@@ -21,6 +21,7 @@ Writing software professionally since 1998, in the IT Business since 1996.
 * GSSF - Master Civilian
 * SHOOT SIG - N/A No rating System Yet
 
+[More About Shooting History](joemky_shooting.resume.md)
 
 [YouTube](http://jm.myguncollection.net) - Video's of Matches and Reviews
 
